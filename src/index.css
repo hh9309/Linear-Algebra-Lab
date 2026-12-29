@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; }
+body { font-feature-settings: "tnum" on, "lnum" on; }
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
+input[type=number] { -moz-appearance: textfield; }
+.katex { font-size: 1.02em; }
+.katex-display { margin: 0; }
+@keyframes la-fade-slide { from { opacity: 0.25; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
+.la-anim-in { animation: la-fade-slide .38s ease-out; }
+@media print {
+  aside, header, footer, button { display: none !important; }
+  body { background: #fff; }
+}
